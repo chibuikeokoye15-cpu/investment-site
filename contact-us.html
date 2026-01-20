@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Investmoon</title>
+  <link rel="stylesheet" href="contact-us.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="nav-container">
+    <div class="logo">Investmoon</div>
+    <nav class="nav-links">
+      <a href="http://127.0.0.1:5500/Investmoon.html">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Insights</a>
+      <a href="#" class="nav-btn">Get Started</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="contact-hero reveal">
+  <h1>Let’s Build Your Financial Future Together</h1>
+  <p>
+    Connect with our investment professionals and discover strategies
+    designed to protect, grow, and optimize your wealth.
+  </p>
+</section>
+
+<!-- CONTACT INFO -->
+<section class="contact-info">
+  <div class="info-card reveal">
+    <h3>Global Office</h3>
+    <p>London, New York, Dubai</p>
+  </div>
+  <div class="info-card reveal">
+    <h3>Email Us</h3>
+    <p>contact@investmoon.com</p>
+  </div>
+  <div class="info-card reveal">
+    <h3>Call Anytime</h3>
+    <p>+1 (800) 456-7890</p>
+  </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="contact-form-section">
+  <div class="form-wrapper reveal">
+    <h2>Send Us a Message</h2>
+    <p>
+      Our advisors respond within 24 hours to discuss your investment goals.
+    </p>
+
+    <form class="contact-form">
+      <div class="form-row">
+        <input type="text" placeholder="Full Name" required />
+        <input type="email" placeholder="Email Address" required />
+      </div>
+      <input type="text" placeholder="Subject" />
+      <textarea placeholder="Tell us about your investment goals"></textarea>
+      <button type="submit">Submit Request</button>
+    </form>
+  </div>
+</section>
+
+<!-- MAP PLACEHOLDER -->
+<section class="map reveal">
+  <div class="map-box">Map Integration Placeholder</div>
+</section>
+
+<!-- CTA -->
+<section class="contact-cta reveal">
+  <h2>Do Not Hesitate to Invest With Confidence</h2>
+  <p>
+    Our proven strategies and expert guidance deliver the best
+    opportunities in today’s global markets.
+  </p>
+  <a href="#" class="btn primary">Start Your Journey</a>
+</section>
+
+
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <!-- BRAND -->
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <!-- ADD YOUR LOGO HERE -->
+      </div>
+
+      <p class="footer-desc">
+        Investmoon is a trusted investment platform delivering
+        intelligent financial strategies and long-term growth solutions.
+      </p>
+
+      <div class="footer-socials">
+        <!-- ADD SOCIAL ICONS HERE -->
+        <a href="#" class="social-box"></a>
+        <a href="#" class="social-box"></a>
+        <a href="#" class="social-box"></a>
+        <a href="#" class="social-box"></a>
+      </div>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="http://127.0.0.1:5500/Investmoon.html">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- USEFUL LINKS -->
+    <div class="footer-links">
+      <h4>Useful Links</h4>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="#">Disclaimer</a></li>
+        <li><a href="#">Support</a></li>
+        <li><a href="#">FAQ</a></li>
+      </ul>
+    </div>
+
+    <!-- NEWSLETTER -->
+    <div class="footer-newsletter">
+      <h4>Newsletter</h4>
+      <p>
+        Subscribe to receive expert insights, market updates,
+        and exclusive investment opportunities.
+      </p>
+
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your Email Address">
+        <button type="submit">
+          <!-- ADD SEND ICON HERE -->
+        </button>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- FOOTER BOTTOM -->
+  <div class="footer-bottom">
+    <p>Finance & Investment Template Kit by Jegtheme</p>
+    <p>Copyright © Investmoon 2026. All rights reserved.</p>
+  </div>
+
+</footer>
+
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+
+    const animatedSections = document.querySelectorAll('.reveal');
+
+    function revealOnScroll() {
+      const triggerBottom = window.innerHeight * 0.85;
+
+      animatedSections.forEach((item, index) => {
+        const boxTop = item.getBoundingClientRect().top;
+
+        if (boxTop < triggerBottom) {
+          setTimeout(() => {
+            item.classList.add('visible');
+          }, index * 150);
+        }
+      });
+    }
+
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll();
+
+  });
+</script>
+<script>
+function submitIssue() {
+    const fullName = document.getElementById("fullName").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const message = document.getElementById("message").value.trim();
+    const formMsg = document.getElementById("formMsg");
+
+    // Clear message first
+    formMsg.innerHTML = "";
+
+    // Validation
+    if (!fullName || !email || !phone || !message) {
+        formMsg.style.color = "#ef4444"; // red
+        formMsg.innerHTML = "❌ Please fill in all fields before submitting.";
+        return;
+    }
+
+    // Email format check
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailPattern.test(email)) {
+        formMsg.style.color = "#ef4444";
+        formMsg.innerHTML = "❌ Enter a valid email address.";
+        return;
+    }
+
+    // Phone check (must be digits)
+    if (!/^\d+$/.test(phone)) {
+        formMsg.style.color = "#ef4444";
+        formMsg.innerHTML = "❌ Phone number must contain only numbers.";
+        return;
+    }
+
+    // SUCCESS
+    formMsg.style.color = "#22c55e"; // green
+    formMsg.innerHTML = "✅ Issue Submitted Successfully!";
+
+    // Optional: clear input fields
+    document.getElementById("fullName").value = "";
+    document.getElementById("email").value = "";
+    document.getElementById("phone").value = "";
+    document.getElementById("message").value = "";
+
+    // Later you can connect this to Firebase if you want
+}
+</script>
+
+
+</body>
+</html>

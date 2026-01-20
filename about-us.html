@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | Investmoon</title>
+
+<style>
+/* ================== RESET ================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================== BASE ================== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #ffffff;
+  color: #1c1c1c;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ================== NAVBAR ================== */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #ffffff;
+  border-bottom: 1px solid #eee;
+  padding: 1.2rem 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #0f6b73;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #0f6b73;
+}
+
+.nav-btn {
+  background: #0f6b73;
+  color: #fff;
+  padding: 0.6rem 1.4rem;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.nav-btn:hover {
+  background: #0b545b;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* ================== MOBILE MENU ================== */
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  background: #ffffff;
+  border-top: 1px solid #eee;
+  padding: 1.5rem 8%;
+}
+
+.mobile-menu a {
+  padding: 0.8rem 0;
+  font-weight: 500;
+  border-bottom: 1px solid #f2f2f2;
+}
+
+/* ================== ABOUT SECTION ================== */
+.about-section {
+  padding: 6rem 8%;
+}
+
+.about-wrapper {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.about-title {
+  font-size: 3rem;
+  color: #0f3d46;
+  margin-bottom: 1.5rem;
+}
+
+.about-subtitle {
+  font-size: 1.1rem;
+  color: #0f6b73;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.about-text {
+  font-size: 1.05rem;
+  color: #444;
+  margin-bottom: 1.5rem;
+}
+
+/* Buttons */
+.about-actions {
+  margin-top: 2rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-primary {
+  background: #0f6b73;
+  color: #fff;
+  padding: 0.9rem 2rem;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #0b545b;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 2px solid #0f6b73;
+  color: #0f6b73;
+  padding: 0.9rem 2rem;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+  background: #0f6b73;
+  color: #fff;
+}
+
+/* ================== FOOTER ================== */
+.footer {
+  background: #f9f9f9;
+  padding: 4rem 8%;
+  margin-top: 5rem;
+}
+
+.footer-grid {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.footer h3 {
+  color: #0f3d46;
+  margin-bottom: 1rem;
+}
+
+.footer p,
+.footer a {
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.footer a:hover {
+  color: #0f6b73;
+}
+
+/* ================== ANIMATION ================== */
+.reveal {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ================== RESPONSIVE ================== */
+@media (max-width: 900px) {
+  .nav-links {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .about-title {
+    font-size: 2.2rem;
+  }
+
+  .about-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-grid {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================== NAVBAR ================== -->
+<nav class="navbar">
+  <div class="logo">Investmoon</div>
+
+  <div class="nav-links">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <a href="#" class="nav-btn">Get Started</a>
+
+  <div class="hamburger" id="hamburger">☰</div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#">Home</a>
+  <a href="#">About Us</a>
+  <a href="#">Services</a>
+  <a href="#">Portfolio</a>
+  <a href="#">Profile</a>
+  <a href="#">Settings</a>
+  <a href="#">Support</a>
+  <a href="#">Logout</a>
+</div>
+
+<!-- ================== ABOUT ================== -->
+<section class="about-section">
+  <div class="about-wrapper reveal">
+
+    <p class="about-subtitle">Who We Are</p>
+    <h1 class="about-title">Built on Trust. Driven by Vision. Focused on Your Future.</h1>
+
+    <p class="about-text">
+      At Investmoon, we believe that investing is more than numbers, charts, or short-term gains.
+      It is about **building confidence**, **creating legacy**, and **unlocking opportunities**
+      that shape a stronger financial future.
+    </p>
+
+    <p class="about-text">
+      We are a forward-thinking investment firm committed to empowering individuals, businesses,
+      and institutions with strategies designed for stability, growth, and long-term success.
+      Our philosophy is rooted in discipline, transparency, and a deep understanding of global markets.
+    </p>
+
+    <p class="about-text">
+      Every decision we make is guided by one principle: **your success comes first**.
+      We combine expert analysis, innovative thinking, and proven investment frameworks
+      to deliver solutions that stand strong through changing economic cycles.
+    </p>
+
+    <p class="about-text">
+      Our team is made up of seasoned professionals who bring integrity, precision,
+      and passion into every portfolio we manage. We do not chase hype.
+      We build strategies that endure.
+    </p>
+
+    <div class="about-actions">
+      <a href="#" class="btn-primary">Start Investing</a>
+      <a href="#" class="btn-outline">Contact Our Experts</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================== FOOTER ================== -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <h3>Investmoon</h3>
+      <p>Professional investment solutions designed to secure your future.</p>
+    </div>
+
+    <div>
+      <h3>Company</h3>
+      <a href="#">About Us</a><br>
+      <a href="#">Careers</a><br>
+      <a href="#">Insights</a>
+    </div>
+
+    <div>
+      <h3>Support</h3>
+      <a href="#">Help Center</a><br>
+      <a href="#">Privacy Policy</a><br>
+      <a href="#">Terms & Conditions</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ================== JS ================== -->
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+
+  // Mobile Menu
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  hamburger.addEventListener('click', () => {
+    mobileMenu.style.display =
+      mobileMenu.style.display === 'flex' ? 'none' : 'flex';
+  });
+
+  // Reveal Animation
+  const reveals = document.querySelectorAll('.reveal');
+
+  function revealOnScroll() {
+    const triggerBottom = window.innerHeight * 0.85;
+
+    reveals.forEach(el => {
+      const top = el.getBoundingClientRect().top;
+      if (top < triggerBottom) {
+        el.classList.add('visible');
+      }
+    });
+  }
+
+  window.addEventListener('scroll', revealOnScroll);
+  revealOnScroll();
+});
+</script>
+
+</body>
+</html>

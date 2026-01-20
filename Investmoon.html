@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Investmoon</title>
+  <link rel="stylesheet" href="Investmoon.css" />
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="logo-placeholder.png" alt="Investmoon logo" />
+      <h1>Investmoon</h1>
+    </div>
+    <div class="menu-icon">&#9776;</div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <p class="subheading">Increase Your Assets</p>
+      <h1>Investment For The Future<br>And To The Moon</h1>
+      <p class="description">
+        We help you grow and protect your wealth with smart, data-driven strategies built for long-term success.
+      </p>
+      <div class="buttons">
+        <a href="#" class="btn primary">Get Started</a>
+        <a href="#" class="btn secondary">Learn More →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services">
+    <div class="service-item">
+      <div class="service-icon">
+        <!-- Add your Wealth Management icon here -->
+        <img src="wealth-icon.jpg" alt="Wealth Management Icon">
+      </div>
+      <div class="service-text">
+        <h3>Wealth Management</h3>
+        <p>
+          Tailored financial planning and investment strategies designed to help you grow and preserve your assets for
+          the future.
+        </p>
+      </div>
+    </div>
+
+    <div class="service-item">
+      <div class="service-icon">
+        <!-- Add your Invest Management icon here -->
+        <img src="invest-icon.jpg" alt="Invest Management Icon">
+      </div>
+      <div class="service-text">
+        <h3>Invest Management</h3>
+        <p>
+          Data-driven investment solutions that balance innovation and security to maximize your portfolio’s potential.
+        </p>
+      </div>
+    </div>
+
+    <div class="service-item">
+      <div class="service-icon">
+        <!-- Add your Sales & Trading icon here -->
+        <img src="sales-icon.jpg" alt="Sales and Trading Icon">
+      </div>
+      <div class="service-text">
+        <h3>Sales & Trading</h3>
+        <p>
+          Access fast, reliable trading services with real-time market insights and expert execution across global
+          markets.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scroll Animation Script -->
+  <script>
+    const serviceItems = document.querySelectorAll('.service-item');
+
+    function revealOnScroll() {
+      const triggerBottom = window.innerHeight * 0.85;
+
+      serviceItems.forEach(item => {
+        const boxTop = item.getBoundingClientRect().top;
+
+        if (boxTop < triggerBottom) {
+          item.classList.add('visible');
+        }
+      });
+    }
+
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll();
+  </script>
+
+  <!-- About Section -->
+  <section class="about">
+    <div class="about-container">
+
+      <!-- CEO Image and Intro -->
+      <div class="about-image">
+        <img src="ceo.jpg" alt="CEO Portrait">
+        <div class="ceo-info">
+          <h3>James P. Morrison</h3>
+          <p>Chairman and CEO</p>
+        </div>
+        <!-- Add your play icon here if needed -->
+        <div class="play-icon">
+          ▶
+        </div>
+      </div>
+
+      <!-- Text Content -->
+      <div class="about-text">
+        <h4>Welcome To Investmoon</h4>
+        <h2>We Aim To Be The Best Invest Manager In The World</h2>
+        <p>
+          We combine decades of expertise with forward-thinking strategies to deliver lasting financial success for our
+          clients worldwide.
+        </p>
+
+        <ul class="about-list">
+          <li>✔ Professional team</li>
+          <li>✔ Certified and experienced advisors</li>
+          <li>✔ Quality investment research</li>
+          <li>✔ Broad market capabilities</li>
+          <li>✔ Trustworthy partnerships</li>
+          <li>✔ High integrity</li>
+          <li>✔ Exceptional service delivery</li>
+          <li>✔ Global business reach</li>
+        </ul>
+
+        <a href="#" class="btn about-btn">About Us</a>
+      </div>
+    </div>
+
+    <!-- Trusted Clients Section -->
+    <div class="clients">
+      <p>Trusted Over <span>+1200</span> Clients Around The World</p>
+      <div class="client-logos">
+        <img src="monaco-logo.png" alt="Monaco Logo">
+        <img src="marine-logo.png" alt="Marine Poolcoast Logo">
+      </div>
+    </div>
+  </section>
+
+
+  <script>
+    const animatedSections = document.querySelectorAll('.service-item, .about-image, .about-text');
+
+    function revealOnScroll() {
+      const triggerBottom = window.innerHeight * 0.85;
+
+      animatedSections.forEach((item, index) => {
+        const boxTop = item.getBoundingClientRect().top;
+
+        if (boxTop < triggerBottom) {
+          setTimeout(() => item.classList.add('visible'), index * 150);
+        }
+      });
+    }
+
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll();
+  </script>
+
+
+<!-- WHY INVEST SECTION -->
+<section class="why-invest-wrapper">
+
+  <!-- FIRST WRITE-UP (ALONE, NOT FLEXED) -->
+  <div class="why-intro reveal">
+    <p class="subtitle">Our Expertise</p>
+    <h2>Why Invest With Investmoon?</h2>
+    <p class="text">
+      We provide trusted investment solutions backed by research, integrity,
+      and a deep understanding of global financial markets.
+    </p>
+    <a href="#" class="btn primary">Contact Us</a>
+  </div>
+
+  <!-- THREE CARDS -->
+  <div class="why-cards">
+
+    <div class="why-card reveal">
+      <img src="handshake.jpg" alt="Trusted Investors">
+      <div class="why-card-text">
+        <h3>Trusted by Investors</h3>
+        <p>
+          Our clients trust us because we deliver consistent value
+          and transparent investment strategies.
+        </p>
+        <a href="#" class="learn-link">Learn More →</a>
+      </div>
+    </div>
+
+    <div class="why-card reveal">
+      <img src="office.jpg" alt="Professional Team">
+      <div class="why-card-text">
+        <h3>Professional Team</h3>
+        <p>
+          Our experienced advisors bring insight, discipline,
+          and dedication to every investment decision.
+        </p>
+        <a href="#" class="learn-link">Learn More →</a>
+      </div>
+    </div>
+
+    <div class="why-card reveal">
+      <img src="secure-img.jpg" alt="Global Reach">
+      <div class="why-card-text">
+        <h3>Global Reach</h3>
+        <p>
+          We operate across markets worldwide, helping clients
+          seize opportunities wherever they arise.
+        </p>
+        <a href="#" class="learn-link">Learn More →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+
+    const animatedSections = document.querySelectorAll('.reveal');
+
+    function revealOnScroll() {
+      const triggerBottom = window.innerHeight * 0.85;
+
+      animatedSections.forEach((item, index) => {
+        const boxTop = item.getBoundingClientRect().top;
+
+        if (boxTop < triggerBottom) {
+          setTimeout(() => {
+            item.classList.add('visible');
+          }, index * 150);
+        }
+      });
+    }
+
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll();
+
+  });
+</script>
+
+
+<section class="how-we-work">
+
+  <div class="how-intro reveal">
+    <p class="subtitle">How We Work</p>
+    <h2>Leading the Best Investment Management Team</h2>
+    <p class="intro-text">
+      Our approach combines disciplined strategy, expert insight,
+      and long-term vision to help our clients build lasting financial success.
+    </p>
+    <a href="#" class="btn primary">Learn More</a>
+  </div>
+
+  <div class="accordion">
+
+    <!-- ITEM 1 (OPEN BY DEFAULT) -->
+    <div class="accordion-item active reveal">
+      <button class="accordion-header">
+        First-class investment solutions
+        <span class="icon">−</span>
+      </button>
+      <div class="accordion-content">
+        <p>
+          We design tailored investment solutions based on deep research,
+          market intelligence, and a clear understanding of each client’s goals.
+        </p>
+      </div>
+    </div>
+
+    <!-- ITEM 2 -->
+    <div class="accordion-item reveal">
+      <button class="accordion-header">
+        Building the ideas of the future
+        <span class="icon">+</span>
+      </button>
+      <div class="accordion-content">
+        <p>
+          Our team focuses on innovation and forward-thinking strategies
+          that adapt to changing markets and emerging global opportunities.
+        </p>
+      </div>
+    </div>
+
+    <!-- ITEM 3 -->
+    <div class="accordion-item reveal">
+      <button class="accordion-header">
+        Investment plan consulting
+        <span class="icon">+</span>
+      </button>
+      <div class="accordion-content">
+        <p>
+          We provide expert guidance to structure investment plans that
+          balance risk, performance, and long-term financial security.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+
+  /* REVEAL ANIMATION */
+  const animatedSections = document.querySelectorAll('.reveal');
+
+  function revealOnScroll() {
+    const triggerBottom = window.innerHeight * 0.85;
+
+    animatedSections.forEach((item, index) => {
+      const boxTop = item.getBoundingClientRect().top;
+
+      if (boxTop < triggerBottom) {
+        setTimeout(() => {
+          item.classList.add('visible');
+        }, index * 150);
+      }
+    });
+  }
+
+  window.addEventListener('scroll', revealOnScroll);
+  revealOnScroll();
+
+  /* ACCORDION */
+  const accordionItems = document.querySelectorAll('.accordion-item');
+
+  accordionItems.forEach(item => {
+    const header = item.querySelector('.accordion-header');
+
+    header.addEventListener('click', () => {
+      accordionItems.forEach(i => {
+        i.classList.remove('active');
+        i.querySelector('.icon').textContent = '+';
+      });
+
+      item.classList.add('active');
+      item.querySelector('.icon').textContent = '−';
+    });
+  });
+
+});
+</script>
+
+<section class="stats-section">
+
+  <!-- Overlay -->
+  <div class="stats-overlay"></div>
+
+  <!-- Slider -->
+  <div class="stats-slider reveal">
+
+    <div class="stats-track">
+
+      <!-- ITEM 1 -->
+      <div class="stat-item">
+        <div class="stat-icon">
+          <!-- Add icon here -->
+        </div>
+        <h3>1,470+</h3>
+        <p>Happy Clients</p>
+      </div>
+
+      <!-- ITEM 2 -->
+      <div class="stat-item">
+        <div class="stat-icon"></div>
+        <h3>1,200+</h3>
+        <p>Projects Completed</p>
+      </div>
+
+      <!-- ITEM 3 -->
+      <div class="stat-item">
+        <div class="stat-icon"></div>
+        <h3>25+</h3>
+        <p>Years Experience</p>
+      </div>
+
+      <!-- ITEM 4 -->
+      <div class="stat-item">
+        <div class="stat-icon"></div>
+        <h3>100+</h3>
+        <p>Team Members</p>
+      </div>
+
+      <!-- ITEM 5 -->
+      <div class="stat-item">
+        <div class="stat-icon"></div>
+        <h3>50+</h3>
+        <p>Global Partners</p>
+      </div>
+
+      <!-- ITEM 6 -->
+      <div class="stat-item">
+        <div class="stat-icon"></div>
+        <h3>98%</h3>
+        <p>Client Retention</p>
+      </div>
+
+      <!-- ITEM 7 -->
+      <div class="stat-item">
+        <div class="stat-icon"></div>
+        <h3>24/7</h3>
+        <p>Support Access</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+
+  const animatedSections = document.querySelectorAll('.reveal');
+
+  function revealOnScroll() {
+    const triggerBottom = window.innerHeight * 0.85;
+
+    animatedSections.forEach((item) => {
+      const boxTop = item.getBoundingClientRect().top;
+
+      if (boxTop < triggerBottom) {
+        item.classList.add('visible');
+      }
+    });
+  }
+
+  window.addEventListener('scroll', revealOnScroll);
+  revealOnScroll();
+
+});
+</script>
+<section class="our-team">
+  <div class="our-team-text">
+    <h4>Our Team</h4><br>
+    <h2>Meet Our Expert Team</h2><br>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur laborum amet aliquid <br> consectetur, ullam ipsam recusandae iure maxime!</p>
+  </div>
+<section class="team-section">
+
+  <div class="team-wrapper">
+
+    <div class="team-card reveal">
+      <img src="our-team-img1.jpg" alt="Team Member">
+      <div class="team-overlay">
+        <h3>James Anderson</h3>
+        <p>Chief Investment Officer</p>
+      </div>
+    </div>
+
+    <div class="team-card reveal">
+      <img src="our-team-img2.jpg" alt="Team Member">
+      <div class="team-overlay">
+        <h3>Emily Carter</h3>
+        <p>Senior Portfolio Manager</p>
+      </div>
+    </div>
+
+    <div class="team-card reveal">
+      <img src="our-team-img3.jpg" alt="Team Member">
+      <div class="team-overlay">
+        <h3>Michael Roberts</h3>
+        <p>Market Strategy Director</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+
+  const animatedItems = document.querySelectorAll('.reveal');
+
+  function revealOnScroll() {
+    const triggerBottom = window.innerHeight * 0.85;
+
+    animatedItems.forEach((item, index) => {
+      const itemTop = item.getBoundingClientRect().top;
+
+      if (itemTop < triggerBottom) {
+        setTimeout(() => {
+          item.classList.add('visible');
+        }, index * 150);
+      }
+    });
+  }
+
+  window.addEventListener('scroll', revealOnScroll);
+  revealOnScroll();
+
+});
+</script>
+
+<section class="pricing-section">
+
+  <!-- HEADER -->
+  <div class="pricing-header reveal">
+    <p class="subtitle">Our Pricing</p>
+    <h2>Affordable Investment Plans</h2>
+
+    <!-- professional divider -->
+    <div class="pricing-divider"></div>
+
+    <p class="pricing-intro">
+      Choose a flexible investment plan designed to support your financial
+      growth with transparency, guidance, and long-term value.
+    </p>
+  </div>
+
+  <!-- PRICING CARDS -->
+  <div class="pricing-cards">
+
+    <!-- CARD 1 -->
+    <div class="pricing-card reveal">
+      <h3>Invest Beginner</h3>
+      <p class="plan-desc">
+        A simple and affordable plan for individuals starting their
+        investment journey with expert guidance.
+      </p>
+
+      <div class="price">
+        <span class="amount">$69</span>
+        <span class="duration">/ Month</span>
+      </div>
+
+      <ul class="features">
+        <li class="active">Personal investment advice</li>
+        <li class="active">Basic investing access</li>
+        <li class="inactive">Banking access</li>
+        <li class="inactive">Insurance access</li>
+      </ul>
+
+      <a href="#" class="btn primary">Get Started</a>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="pricing-card reveal">
+      <h3>Professional</h3>
+      <p class="plan-desc">
+        Designed for growing investors who want broader access and
+        structured portfolio management.
+      </p>
+
+      <div class="price">
+        <span class="amount">$129</span>
+        <span class="duration">/ Month</span>
+      </div>
+
+      <ul class="features">
+        <li class="active">Advanced investment advice</li>
+        <li class="active">Full investing access</li>
+        <li class="active">Banking access</li>
+        <li class="inactive">Insurance access</li>
+      </ul>
+
+      <a href="#" class="btn primary">Get Started</a>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="pricing-card reveal">
+      <h3>Enterprise</h3>
+      <p class="plan-desc">
+        A complete solution for high-value investors seeking full financial
+        coverage and premium support.
+      </p>
+
+      <div class="price">
+        <span class="amount">$249</span>
+        <span class="duration">/ Month</span>
+      </div>
+
+      <ul class="features">
+        <li class="active">Dedicated financial advisor</li>
+        <li class="active">Unlimited investing access</li>
+        <li class="active">Banking access</li>
+        <li class="active">Insurance access</li>
+      </ul>
+
+      <a href="#" class="btn primary">Get Started</a>
+    </div>
+
+  </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+
+  const animatedSections = document.querySelectorAll('.reveal');
+
+  function revealOnScroll() {
+    const triggerBottom = window.innerHeight * 0.85;
+
+    animatedSections.forEach((item, index) => {
+      const boxTop = item.getBoundingClientRect().top;
+
+      if (boxTop < triggerBottom) {
+        setTimeout(() => {
+          item.classList.add('visible');
+        }, index * 150);
+      }
+    });
+  }
+
+  window.addEventListener('scroll', revealOnScroll);
+  revealOnScroll();
+
+});
+</script>
+
+<div class="contact-us">
+  <h2>Don't Hesitate to Invest Now, We Will Give <br> you the best</h2>
+  <p>Invest with confidence today, as our proven expertise delivers secure growth, strategic opportunities,<br> and exceptional long-term financial value.</p>
+  <a href=""><button>CONTACT US</button></a>
+</div>
+
+
+<!-- BLOG SECTION -->
+<section class="blog-section">
+
+  <!-- BLOG HEADER (APPEARS ONCE) -->
+  <div class="blog-header reveal">
+    <div class="blog-header-text">
+      <p class="subtitle">Our Blogs</p>
+      <h2>Latest Blog & Articles</h2>
+    </div>
+    <a href="#" class="btn primary">View All Blog</a>
+  </div>
+
+  <!-- BLOG CARDS -->
+  <div class="blog-cards">
+
+    <!-- BLOG CARD 1 -->
+    <article class="blog-card reveal">
+      <div class="blog-image">
+        <!-- ADD IMAGE HERE -->
+        <img src="insight-img.jpg" alt="Market Risk Management">
+        <span class="blog-tag">Insight</span>
+      </div>
+
+      <div class="blog-content">
+        <h3>Managing Financial Risk in Uncertain Markets</h3>
+        <p class="blog-date">August 9, 2021</p>
+        <p class="blog-text">
+          Learn how disciplined investment strategies and risk management
+          techniques help investors protect capital during market volatility.
+        </p>
+        <a href="#" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <!-- BLOG CARD 2 -->
+    <article class="blog-card reveal">
+      <div class="blog-image">
+        <img src="finance-img.jpg" alt="Long Term Investing">
+        <span class="blog-tag">Strategy</span>
+      </div>
+
+      <div class="blog-content">
+        <h3>The Power of Long-Term Investment Planning</h3>
+        <p class="blog-date">September 2, 2021</p>
+        <p class="blog-text">
+          Discover why long-term thinking, patience, and consistency
+          remain the foundation of sustainable wealth creation.
+        </p>
+        <a href="#" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+    <!-- BLOG CARD 3 -->
+    <article class="blog-card reveal">
+      <div class="blog-image">
+        <img src="investment-img.jpg" alt="Investment Opportunities">
+        <span class="blog-tag">Investment</span>
+      </div>
+
+      <div class="blog-content">
+        <h3>Identifying Smart Investment Opportunities</h3>
+        <p class="blog-date">October 15, 2021</p>
+        <p class="blog-text">
+          We explore how market research, data analysis,
+          and timing help investors identify high-potential opportunities.
+        </p>
+        <a href="#" class="read-more">Read More →</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+
+  const animatedSections = document.querySelectorAll('.reveal');
+
+  function revealOnScroll() {
+    const triggerBottom = window.innerHeight * 0.85;
+
+    animatedSections.forEach((item, index) => {
+      const boxTop = item.getBoundingClientRect().top;
+
+      if (boxTop < triggerBottom) {
+        setTimeout(() => {
+          item.classList.add('visible');
+        }, index * 150);
+      }
+    });
+  }
+
+  window.addEventListener('scroll', revealOnScroll);
+  revealOnScroll();
+
+});
+</script>
+
+<section class="contact-info-section reveal">
+  <div class="contact-info-container">
+
+    <div class="contact-info-item">
+      <div class="contact-icon">📞</div>
+      <h4>Call Us</h4>
+      <p>(+62) 81 314 239</p>
+    </div>
+
+    <div class="contact-info-item">
+      <div class="contact-icon">✉️</div>
+      <h4>Email Us</h4>
+      <p>investmoon@domain.com</p>
+    </div>
+
+    <div class="contact-info-item">
+      <div class="contact-icon">📍</div>
+      <h4>Our Location</h4>
+      <p>Jalan Sunset Road No. 20</p>
+    </div>
+
+    <div class="contact-info-item">
+      <div class="contact-icon">⏰</div>
+      <h4>Work Hours</h4>
+      <p>09:00 AM – 10:00 PM</p>
+    </div>
+
+  </div>
+</section>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const animatedSections = document.querySelectorAll('.reveal');
+
+  function revealOnScroll() {
+    const triggerBottom = window.innerHeight * 0.85;
+
+    animatedSections.forEach((item, index) => {
+      const boxTop = item.getBoundingClientRect().top;
+
+      if (boxTop < triggerBottom) {
+        setTimeout(() => {
+          item.classList.add('visible');
+        }, index * 150);
+      }
+    });
+  }
+
+  window.addEventListener('scroll', revealOnScroll);
+  revealOnScroll();
+});
+</script>
+
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <!-- BRAND -->
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <!-- ADD YOUR LOGO HERE -->
+      </div>
+
+      <p class="footer-desc">
+        Investmoon is a trusted investment platform delivering
+        intelligent financial strategies and long-term growth solutions.
+      </p>
+
+      <div class="footer-socials">
+        <!-- ADD SOCIAL ICONS HERE -->
+        <a href="#" class="social-box"></a>
+        <a href="#" class="social-box"></a>
+        <a href="#" class="social-box"></a>
+        <a href="#" class="social-box"></a>
+      </div>
+    </div>
+
+    <!-- QUICK LINKS -->
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="http://127.0.0.1:5500/contact-us.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- USEFUL LINKS -->
+    <div class="footer-links">
+      <h4>Useful Links</h4>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="#">Disclaimer</a></li>
+        <li><a href="#">Support</a></li>
+        <li><a href="#">FAQ</a></li>
+      </ul>
+    </div>
+
+    <!-- NEWSLETTER -->
+    <div class="footer-newsletter">
+      <h4>Newsletter</h4>
+      <p>
+        Subscribe to receive expert insights, market updates,
+        and exclusive investment opportunities.
+      </p>
+
+      <form class="newsletter-form">
+        <input type="email" placeholder="Your Email Address">
+        <button type="submit">
+          <!-- ADD SEND ICON HERE -->
+        </button>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- FOOTER BOTTOM -->
+  <div class="footer-bottom">
+    <p>Finance & Investment Template Kit by Jegtheme</p>
+    <p>Copyright © Investmoon 2026. All rights reserved.</p>
+  </div>
+
+</footer>
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+  </body>
+  </html>
+  
+
+  

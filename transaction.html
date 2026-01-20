@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Investmoon Secure Transaction</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+/* ================= BASE ================= */
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:Poppins,Arial,sans-serif;
+  background:#fff;
+  color:#0a0f14;
+}
+
+/* ================= NAV ================= */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:1.2rem 6%;
+  background:#0f3d46;
+  color:#fff;
+}
+.nav-links a{
+  margin:0 14px;
+  text-decoration:none;
+  color:#fff;
+  font-weight:500;
+}
+.nav-btn{
+  background:#00a9a5;
+  border:none;
+  padding:10px 18px;
+  border-radius:6px;
+  color:#fff;
+  font-weight:600;
+  cursor:pointer;
+}
+.hamburger{display:none;font-size:24px}
+
+/* ================= SECTION ================= */
+.section{
+  padding:6rem 6%;
+}
+.wrapper{
+  display:flex;
+  gap:4rem;
+  align-items:flex-start;
+}
+
+/* ================= INFO ================= */
+.info h1{
+  font-size:3rem;
+  margin-bottom:1rem;
+}
+.info p{
+  color:#444;
+  font-size:1.1rem;
+  margin-bottom:2rem;
+}
+.info ul li{
+  margin-bottom:10px;
+  font-weight:500;
+}
+
+/* ================= FORM ================= */
+.form{
+  background:#f9f9f9;
+  padding:2.5rem;
+  border-radius:18px;
+  width:100%;
+  max-width:430px;
+  box-shadow:0 25px 60px rgba(0,0,0,.08);
+}
+.form h2{margin-bottom:1.5rem}
+.form label{
+  display:block;
+  margin-top:1rem;
+  font-size:.9rem;
+}
+.form input,.form select{
+  width:100%;
+  padding:12px;
+  margin-top:6px;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+.row{
+  display:flex;
+  gap:1rem;
+}
+.pay-btn{
+  margin-top:2rem;
+  width:100%;
+  padding:14px;
+  background:#00a9a5;
+  border:none;
+  border-radius:10px;
+  color:#fff;
+  font-weight:700;
+  cursor:pointer;
+}
+.pay-btn:hover{background:#008b87}
+.note{
+  margin-top:1rem;
+  font-size:.85rem;
+  color:#555;
+}
+
+/* ================= FOOTER ================= */
+footer{
+  background:#0f3d46;
+  color:#fff;
+  text-align:center;
+  padding:2rem;
+}
+
+/* ================= ANIMATION ================= */
+.reveal{
+  opacity:0;
+  transform:translateX(-60px);
+  transition:.9s cubic-bezier(.22,1,.36,1);
+}
+.reveal.visible{
+  opacity:1;
+  transform:translateX(0);
+}
+
+/* ================= MOBILE ================= */
+@media(max-width:768px){
+  .wrapper{flex-direction:column}
+  .nav-links,.nav-btn{display:none}
+  .hamburger{display:block}
+  .info h1{font-size:2.2rem}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<header class="navbar">
+  <div class="logo">Investmoon</div>
+  <nav class="nav-links">
+    <a href="#">Home</a>
+    <a href="#">Wallet</a>
+    <a href="#">Invest</a>
+    <a href="#">Contact</a>
+  </nav>
+  <button class="nav-btn">Sign In</button>
+  <div class="hamburger">&#9776;</div>
+</header>
+
+<!-- TRANSACTION -->
+<section class="section reveal">
+  <div class="wrapper">
+
+    <div class="info reveal">
+      <h1>Global Secure Transaction</h1>
+      <p>
+        Fund your Investmoon wallet instantly using licensed global
+        payment gateways. Your card details are never stored on our
+        servers, ensuring maximum security and compliance worldwide.
+      </p>
+      <ul>
+        <li>✔ PCI-DSS compliant processing</li>
+        <li>✔ Instant wallet credit after approval</li>
+        <li>✔ Global country support A–Z</li>
+        <li>✔ Bank-grade encryption</li>
+      </ul>
+    </div>
+
+    <div class="form reveal">
+      <h2>Debit Card Payment</h2>
+
+      <label>Country</label>
+      <select id="country"></select>
+
+      <label>Amount</label>
+      <input type="number" id="amount" placeholder="Enter amount">
+
+      <label>Cardholder Name</label>
+      <input type="text" placeholder="Name on card">
+
+      <label>Card Number</label>
+      <input type="text" placeholder="**** **** **** ****">
+
+      <div class="row">
+        <div>
+          <label>Expiry</label>
+          <input type="text" placeholder="MM / YY">
+        </div>
+        <div>
+          <label>CVV</label>
+          <input type="password" placeholder="***">
+        </div>
+      </div>
+
+      <button class="pay-btn" onclick="processPayment()">
+        Proceed Securely
+      </button>
+
+      <p class="note">
+        🔒 Payments are processed through certified global gateways.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<footer class="reveal">
+  <p>© 2025 Investmoon. All Rights Reserved.</p>
+  <p>Secure • Trusted • Global</p>
+</footer>
+
+<script>
+/* ================= COUNTRIES A–Z ================= */
+const countries=[ "Afghanistan","Albania","Algeria","Argentina","Australia","Austria",
+"Belgium","Brazil","Canada","China","Croatia","Czech Republic","Denmark","Egypt",
+"Finland","France","Germany","Ghana","Greece","Hungary","Iceland","India","Ireland",
+"Italy","Japan","Kenya","Luxembourg","Malaysia","Mexico","Morocco","Netherlands",
+"Nigeria","Norway","Poland","Portugal","Qatar","Romania","Saudi Arabia","Singapore",
+"South Africa","Spain","Sweden","Switzerland","Thailand","Turkey","Ukraine",
+"United Arab Emirates","United Kingdom","United States","Vietnam","Zambia","Zimbabwe"];
+
+const select=document.getElementById("country");
+countries.forEach(c=>{
+  const o=document.createElement("option");
+  o.textContent=c;
+  select.appendChild(o);
+});
+
+/* ================= WALLET (SIMULATED BACKEND) ================= */
+let walletBalance=0;
+
+function processPayment(){
+  const amount=parseFloat(document.getElementById("amount").value);
+  if(!amount||amount<=0){
+    alert("Enter valid amount");
+    return;
+  }
+
+  // Simulate gateway approval
+  setTimeout(()=>{
+    webhookApproved(amount);
+  },1500);
+}
+
+/* ================= WEBHOOK SIMULATION ================= */
+function webhookApproved(amount){
+  walletBalance+=amount;
+  alert("Payment successful!\nWallet credited: $" + walletBalance);
+}
+
+/* ================= REVEAL ANIMATION ================= */
+document.addEventListener("DOMContentLoaded",()=>{
+  const items=document.querySelectorAll(".reveal");
+  function reveal(){
+    const trigger=window.innerHeight*0.85;
+    items.forEach((el,i)=>{
+      if(el.getBoundingClientRect().top<trigger){
+        setTimeout(()=>el.classList.add("visible"),i*150);
+      }
+    });
+  }
+  window.addEventListener("scroll",reveal);
+  reveal();
+});
+</script>
+
+</body>
+</html>
